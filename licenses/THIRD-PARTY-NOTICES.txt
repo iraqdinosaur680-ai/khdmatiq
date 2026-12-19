@@ -1,0 +1,13 @@
+Marginalia Portfolio Template
+Author: Kedhareswer Naidu (https://kedhar.pages.dev).
+License: MIT (as stated in the supplied template README).
+Original demo: https://kedhar-components.pages.dev/#marginalia-portfolio-template
+Original demo photographs attributed to Unsplash in the supplied component README.
+
+GSAP (including ScrollTrigger, ScrollToPlugin and MorphSVGPlugin)
+Copyright (c) 2008-2026, GreenSock. All rights reserved.
+Standard "no charge" license: https://gsap.com/standard-license
+
+React, React DOM & Scheduler: MIT; see bundled license texts.
+Alexandria, Caveat, DM Serif Display, Manrope, Noto Sans Arabic & Poppins:
+SIL Open Font License 1.1; see bundled notices.
